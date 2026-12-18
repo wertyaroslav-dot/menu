@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+profiles.json
+profiles.tmp
